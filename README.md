@@ -20,5 +20,4 @@ the borrower.
 4. Run (Windows): java -cp ".;sqlite-jdbc.jar" SmartLend
 
 ## Team
-Sanjana N
-Ilakkhiya Tamilmalar
+[Sanjana N], [Ilakkhiya Tamilmalar]
